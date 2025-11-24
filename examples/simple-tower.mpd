@@ -1,0 +1,23 @@
+0 FILE simple-tower.ldr
+0 Simple LEGO Tower
+0 Name: simple-tower.ldr
+0 Author: LEGO 3D Viewer
+0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+
+0 STEP 1 - Base layer (2x4 red brick)
+1 4 0 0 0 1 0 0 0 1 0 0 0 1 3001.dat
+0 STEP
+
+0 STEP 2 - Add blue brick
+1 1 0 -24 0 1 0 0 0 1 0 0 0 1 3001.dat
+0 STEP
+
+0 STEP 3 - Add yellow brick
+1 14 0 -48 0 1 0 0 0 1 0 0 0 1 3001.dat
+0 STEP
+
+0 STEP 4 - Add green brick on top
+1 2 0 -72 0 1 0 0 0 1 0 0 0 1 3001.dat
+0 STEP
+
+0 NOFILE
